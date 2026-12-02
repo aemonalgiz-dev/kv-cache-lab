@@ -2,7 +2,7 @@
 
 Language models process a sequence of tokens to predict what comes next. As the sequence grows, the model needs information from the tokens it has already seen. A KV cache keeps the keys and values calculated in the attention layers, so the model can reuse them during generation.
 
-You can inspect the cache on a small language model, compare it with a run that processes the full sequence each time, and see how a shared prefix can be reused. A separate simulation shows how a server might organize cached positions into blocks.
+This repository accompanies **KV-Caching - How it Impacts Your Agents**. You can inspect the cache on a small language model, compare it with a run that processes the full sequence each time, and see how a shared prefix can be reused. A separate simulation shows how a server might organize cached positions into blocks.
 
 ## Get started
 
